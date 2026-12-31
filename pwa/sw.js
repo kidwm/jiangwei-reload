@@ -1,4 +1,4 @@
-const cacheName = "jw-reload-launcher-5";
+const cacheName = "jw-reload-launcher-6";
 const paths = [
   "/",
   "/launcher.js",
